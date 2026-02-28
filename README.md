@@ -1,6 +1,11 @@
 # Churn Analysis and Prediction
 
 Predicting customer churn helps businesses identify at‑risk customers early and take targeted retention actions. This project focuses on exploring churn drivers, building predictive models, and evaluating performance using standard classification metrics.
+<img width="1342" height="760" alt="image" src="https://github.com/user-attachments/assets/23041810-b645-4351-8a34-1cdab33fa818" />
+
+
+<img width="1353" height="748" alt="image" src="https://github.com/user-attachments/assets/43118af0-b821-45f6-9b46-63a11c01be51" />
+
 
 ## What this project does
 - Performs exploratory data analysis (EDA) to understand churn patterns  
